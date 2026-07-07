@@ -1,0 +1,15 @@
+<!-- ADD THIS SECTION AT THE VERY END OF YOUR TEMPLATE -->
+<!-- Replace the previous version with this one -->
+
+<!-- Hidden structured data for automation system -->
+<div style="color: #F5F5F5; font-size: 4pt; margin-top: 2em; opacity: 0.1;">
+---ORDER_DATA_START---
+ORDER_NUMBER: {{ order.order_name | remove: '#' }}
+{% assign item_index = 0 %}
+{% for line_item in shopify_migrated_line_items %}
+{% assign item_index = item_index | plus: 1 %}
+ITEM: {{ item_index }} | {{ line_item.title }} | {{ line_item.variant_title | default: "standard" }} | {{ line_item.quantity }}
+{% endfor %}
+---ORDER_DATA_END---
+</div>
+<!-- End of hidden structured data -->

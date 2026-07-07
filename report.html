@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DTF Production Report - Order #35132</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .summary {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .match-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .match {
+            background: white;
+            border-radius: 8px;
+            padding: 15px;
+            width: calc(50% - 10px);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            box-sizing: border-box;
+        }
+        .match-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        .item-number {
+            background: #007bff;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .confidence {
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .confidence-high { background: #28a745; color: white; }
+        .confidence-med { background: #ffc107; color: black; }
+        .confidence-low { background: #dc3545; color: white; }
+        .match-images {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        .image-box {
+            flex: 1;
+            text-align: center;
+        }
+        .image-box img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            background: #fafafa;
+        }
+        .image-label {
+            margin-top: 8px;
+            font-size: 12px;
+            color: #666;
+            font-weight: bold;
+        }
+        .details {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 5px 0;
+            padding: 5px 0;
+        }
+        .detail-label {
+            font-weight: bold;
+            color: #555;
+        }
+        .detail-value {
+            color: #333;
+        }
+        .filename {
+            font-family: 'Courier New', monospace;
+            font-size: 11px;
+            background: #e9ecef;
+            padding: 4px 8px;
+            border-radius: 3px;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎨 DTF Production Automation - Proof of Concept</h1>
+
+    <div class="summary">
+        <h2>Order Summary</h2>
+        <div class="detail-row">
+            <span class="detail-label">Order Number:</span>
+            <span class="detail-value">#35132</span>
+        </div>
+        <div class="detail-row">
+            <span class="detail-label">Job Folder:</span>
+            <span class="detail-value">35132</span>
+        </div>
+        <div class="detail-row">
+            <span class="detail-label">Total Items:</span>
+            <span class="detail-value">12</span>
+        </div>
+        <div class="detail-row">
+            <span class="detail-label">Generated:</span>
+            <span class="detail-value">2026-02-16 11:33:58</span>
+        </div>
+    </div>
+
+    <h2>Matched Items</h2>
+    <div class="match-container">
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #1</span>
+                <span class="confidence confidence-low">🔴 52% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_1.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_1_Patch_Seahawks_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Seattle Seahawks - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Patch_Seahawks_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #2</span>
+                <span class="confidence confidence-low">🔴 50% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_2.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_2_Seattle_Heart300dpi__1__trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Seattle Seahawks Football Heart - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Seattle_Heart300dpi__1__trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #4</span>
+                <span class="confidence confidence-low">🔴 36% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_4.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_4_best_dad_ever_seattle_seahawks_distressed_text_navy_blue_fathers_day_football_fa_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Best Dad Ever- Seahawks - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">best_dad_ever_seattle_seahawks_distressed_text_navy_blue_fathers_day_football_fa_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #6</span>
+                <span class="confidence confidence-high">🟢 92% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_6.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_6_1708983119-trimmy-Happy St Pat Trex Day.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Happy St. Pat TREX Day- DTF Transfer - 8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">2</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">1708983119-trimmy-Happy St Pat Trex Day.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #7</span>
+                <span class="confidence confidence-low">🔴 55% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_7.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_7_One_The_Hunt_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">On The Hunt - 8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">One_The_Hunt_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #8</span>
+                <span class="confidence confidence-low">🔴 57% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_8.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_8_LoveBanner Great Grandma.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">LOVE BANNER GREAT GRANDMA - 11 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">11 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">LoveBanner Great Grandma.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #9</span>
+                <span class="confidence confidence-high">🟢 97% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_9.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_9_1744113743-trimmy-On my way to make some bad decisions .png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">On my way to make some bad decisions - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">1744113743-trimmy-On my way to make some bad decisions .png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #10</span>
+                <span class="confidence confidence-high">🟢 96% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_10.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_10_Books_And_Coffee 1 (1).png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">BOOKS AND COFFEE - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Books_And_Coffee 1 (1).png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #12</span>
+                <span class="confidence confidence-low">🔴 51% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_12.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_12_1752244162-trimmy-Retro Power Rangers (1).PNG" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Might Morphin Power Rangers - 8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">8 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">1752244162-trimmy-Retro Power Rangers (1).PNG</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #13</span>
+                <span class="confidence confidence-low">🔴 37% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_13.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_13_Mama_Checker_And_Stars_Single_Color_Black_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">Checkered Mama (black) - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">2</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Mama_Checker_And_Stars_Single_Color_Black_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #15</span>
+                <span class="confidence confidence-low">🔴 61% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_15.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_15_Cow_sunglasses_bubblegum_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">BUBBLEGUM COW VDAY - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">2</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Cow_sunglasses_bubblegum_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="match">
+            <div class="match-header">
+                <span class="item-number">Item #16</span>
+                <span class="confidence confidence-low">🔴 40% Confidence</span>
+            </div>
+
+            <div class="match-images">
+                <div class="image-box">
+                    <img src="report_thumbnails/invoice_item_16.png" alt="Invoice Thumbnail">
+                    <div class="image-label">📄 Invoice Thumbnail</div>
+                </div>
+                <div class="image-box">
+                    <img src="report_thumbnails/file_16_Grinch_IceSkating_Valentines_trimmed.png" alt="Print File">
+                    <div class="image-label">🖨️ Print File</div>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="detail-row">
+                    <span class="detail-label">Description:</span>
+                    <span class="detail-value">GRINCH SKATING HEART - 12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Size:</span>
+                    <span class="detail-value">12 inches</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Quantity:</span>
+                    <span class="detail-value">1</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Matched File:</span>
+                    <span class="filename">Grinch_IceSkating_Valentines_trimmed.png</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
